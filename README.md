@@ -5,6 +5,12 @@ This project analyzes Boston crime incident records to identify temporal pattern
 
 The project includes data cleaning, exploratory data analysis, time-based analysis, K-Means clustering, and interactive geographical visualization.
 
+## Live Interactive Map
+
+Explore the interactive Boston Crime Map, featuring five K-Means geographical clusters, incident markers, cluster centres, and a crime density heatmap.
+
+**[View Interactive Boston Crime Map](https://abhijain-tech.github.io/Boston-Crime-Analysis/)**
+
 ## Objectives
 - Analyze yearly, monthly, daily, and district-wise incident patterns.
 - Identify frequently reported offense descriptions.
